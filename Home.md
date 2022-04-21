@@ -2,3 +2,6 @@
 [Version 2.2A](https://github.com/gayte-it/AD-iCT/wiki/AD-iCT-version-2.2A)
 
 Version 2.2B : en cours de développement
+
+[Réflexions sur les PCA-PRA dans un contexte SSO](https://github.com/gayte-it/AD-iCT/files/8529688/Reflexions.sur.les.PCA-PRA.dans.un.contexte.SSO.pdf)
+
