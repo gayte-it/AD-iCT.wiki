@@ -1,7 +1,7 @@
 # Espace de téléchargement du produit AD-iCT
 [Version 2.2A](https://github.com/gayte-it/AD-iCT/wiki/AD-iCT-version-2.2A)
 
-[Version 2.2B] (https://github.com/gayte-it/AD-iCT/wiki/AD-iCT-version-2.2B)
+[Version 2.2B](https://github.com/gayte-it/AD-iCT/wiki/AD-iCT-version-2.2B)
 
 [Réflexions sur les PCA-PRA dans un contexte SSO](https://github.com/gayte-it/AD-iCT/files/8529688/Reflexions.sur.les.PCA-PRA.dans.un.contexte.SSO.pdf)
 
