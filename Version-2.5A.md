@@ -3,8 +3,7 @@
 
 Vous pouvez télécharger les fichiers ZIP suivants : 
 
-[Installeur version 2.5A AD_2_5ai.zip](https://github.com/gayte-it/AD-iCT/files/11138456/ad_2_5ai.zip)
-
+[Installeur version 2.5A AD_2_5ai.zip](https://github.com/gayte-it/AD-iCT/files/11138582/ad_2_5ai.zip)
 
 [Produit 2.5A AD_2_5A.zip](https://github.com/gayte-it/AD-iCT/files/11090056/ad_2_5A.zip)
 
