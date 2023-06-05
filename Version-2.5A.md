@@ -14,5 +14,4 @@ Vous pouvez télécharger les fichiers ZIP suivants :
 
 [Correctif pour support multilingue d'ACS en version US WindowsAP_FIX.zip](https://github.com/gayte-it/AD-iCT/files/11373297/WindowsAP_FIX.zip)
 
-
-
+[Correctif pour export/import non global adictptf25.zip](https://github.com/gayte-it/AD-iCT/files/11653077/adictptf25.zip)
