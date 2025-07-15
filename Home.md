@@ -1,6 +1,6 @@
 # Espace de téléchargement du produit AD-iCT
 
-[Version 2.5A Current Version](https://github.com/gayte-it/AD-iCT/wiki/Version-2.5A)
+[Version 2.5A Current Version](https://github.com/gayte-it/AD-iCT/wiki/Version-2.5A-Current-Version)
 
 [Version 2.2A](https://github.com/gayte-it/AD-iCT/wiki/AD-iCT-version-2.2A)
 
